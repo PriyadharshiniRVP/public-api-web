@@ -83,14 +83,14 @@ cd public-api-web
 npm install
 
 ```
-### Available Scripts
+## Available Scripts
 ``bash
 npm run dev      # Start development server
 npm run build    # Build for production
 npm start        # Start production server
 npm run lint     # Run ESLint
 ``
-### Design Inspiration
+## Design Inspiration
 1.Reference Sites: public-apis pages
 
 2.Design Principles: Clean, minimal, developer-focused
@@ -103,7 +103,7 @@ npm run lint     # Run ESLint
 
 Typography: System fonts for readability
 
-### Key Design Decisions
+##  Key Design Decisions
 1.Card-based Layout - Easy scanning of API information
 
 2.Consistent Spacing - 4px baseline grid for visual harmony
@@ -111,13 +111,13 @@ Typography: System fonts for readability
 3.Accessible Colors - WCAG compliant contrast ratios
 
 4.Interactive Elements - Clear hover and focus states
-### AI Tools used
+## AI Tools used
 
 1.Deepseek - Data Cleaning and formatting
 
 2.Chatgpt - Code templates and Comparison.
 
-### Example AI prompts:
+## Example AI prompts:
 1."Create a responsive API browser component in Next.js with TypeScript that includes search, filter by category, filter by authentication type, and sort functionality. Use Tailwind CSS for styling with dark mode support."
 
 2."Implement a dark/light theme toggle in Next.js that persists user preference across sessions. Include smooth transitions and ensure all components adapt properly.
@@ -127,7 +127,7 @@ I need each API to have: slug, api_name, description, category, authentication_t
 Create a clean JSON structure with proper formatting. Also generate TypeScript interfaces for this data."
 
 
-### Deployment
+## Deployment
 Deployed on Vercel
 
 -The project is deployed on Vercel with:
@@ -140,9 +140,9 @@ Deployed on Vercel
 
 -Custom Domain - Configured through Vercel dashboard
 
-### Learning Outcomes
+## Learning Outcomes
 
-### Technical Skills Developed
+## Technical Skills Developed
 
 - **Next.js App Router Mastery** - Learned extensive knowledge of Next.js 14 App Router, dynamic routing, and server/client component patterns
 - **Tailwind CSS Expertise** - Gained deep understanding of utility-first CSS, responsive design techniques, and dark mode implementation
@@ -155,9 +155,9 @@ Through this project, I gained extensive practical experience with:
 3. **React Patterns** - Custom hooks, state management, performance optimization
 4. **TypeScript** - Interfaces, type safety, generics
 5. **Modern Web Development** - SEO optimization, accessibility, performance metrics
-### Given more time, I would focus on:
+## Given more time, I would focus on:
 
-## UI/UX Polish (2-3 days)
+### UI/UX Polish (2-3 days)
 1. **Enhanced Animations** - Add micro-interactions and smooth transitions
 2. **Better Loading States** - Skeleton loaders and progressive enhancement
 3. **Advanced Filtering** - Multi-select filters and saved preferences
@@ -166,7 +166,7 @@ Through this project, I gained extensive practical experience with:
 This project was a comprehensive learning experience that significantly advanced my skills in modern web development, particularly in Next.js and Tailwind CSS.
 
 
-### Contributing
+## Contributing
 Contributions are welcome! Please follow these steps:
 
 -Fork the repository
@@ -180,7 +180,7 @@ Contributions are welcome! Please follow these steps:
 -Open a Pull Request
 
 
-### Acknowledgments
+## Acknowledgments
 -public-apis community for the dataset
 
 -Next.js Team for the amazing framework
@@ -189,7 +189,7 @@ Contributions are welcome! Please follow these steps:
 
 -RaftLabs for the internship opportunity and assessment
 
-### Contact
+## Contact
 **[Priyadharshini ](mailto:priyarama2209@gmail.com)**
 
 
