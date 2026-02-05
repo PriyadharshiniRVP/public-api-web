@@ -166,6 +166,30 @@ Through this project, I gained extensive practical experience with:
 This project was a comprehensive learning experience that significantly advanced my skills in modern web development, particularly in Next.js and Tailwind CSS.
 
 
+### Contributing
+Contributions are welcome! Please follow these steps:
 
-# Run development server
-npm run dev
+Fork the repository
+
+Create a feature branch (git checkout -b feature/AmazingFeature)
+
+Commit changes (git commit -m 'Add AmazingFeature')
+
+Push to branch (git push origin feature/AmazingFeature)
+
+Open a Pull Request
+
+
+### Acknowledgments
+public-apis community for the dataset
+
+Next.js Team for the amazing framework
+
+Vercel for deployment platform
+
+RaftLabs for the internship opportunity and assessment
+
+### Contact
+**[Priyadharshini ](priyarama2209@gmail.com)**
+
+
