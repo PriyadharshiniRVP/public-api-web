@@ -190,6 +190,6 @@ Vercel for deployment platform
 RaftLabs for the internship opportunity and assessment
 
 ### Contact
-**[Priyadharshini ](priyarama2209@gmail.com)**
+**[Priyadharshini ](mailto:priyarama2209@gmail.com)**
 
 
