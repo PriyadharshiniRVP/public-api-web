@@ -1,0 +1,389 @@
+{
+  "more_remaining_apis": [
+    {
+      "api_name": "Ganjoor",
+      "category": "Books",
+      "base_url": "https://api.ganjoor.net",
+      "description": "Classic Persian poetry works including access to related manuscripts, recitations and music tracks",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Google Books",
+      "category": "Books",
+      "base_url": "https://developers.google.com/books/",
+      "description": "Books",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "GurbaniNow",
+      "category": "Books",
+      "base_url": "https://github.com/GurbaniNow/api",
+      "description": "Fast and Accurate Gurbani RESTful API",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Gutendex",
+      "category": "Books",
+      "base_url": "https://gutendex.com/",
+      "description": "Web-API for fetching data from Project Gutenberg Books Library",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Open Library",
+      "category": "Books",
+      "base_url": "https://openlibrary.org/developers/api",
+      "description": "Books, book covers and related data",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Penguin Publishing",
+      "category": "Books",
+      "base_url": "http://www.penguinrandomhouse.biz/webservices/rest/",
+      "description": "Books, book covers and related data",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "PoetryDB",
+      "category": "Books",
+      "base_url": "https://github.com/thundercomb/poetrydb#readme",
+      "description": "Enables you to get instant data from our vast poetry collection",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Quran",
+      "category": "Books",
+      "base_url": "https://quran.api-docs.io/",
+      "description": "RESTful Quran API with multiple languages",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Quran Cloud",
+      "category": "Books",
+      "base_url": "https://alquran.cloud/api",
+      "description": "A RESTful Quran API to retrieve an Ayah, Surah, Juz or the entire Holy Quran",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Quran-api",
+      "category": "Books",
+      "base_url": "https://github.com/fawazahmed0/quran-api#readme",
+      "description": "Free Quran API Service with 90+ different languages and 400+ translations",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Rig Veda",
+      "category": "Books",
+      "base_url": "https://aninditabasu.github.io/indica/html/rv.html",
+      "description": "Gods and poets, their categories, and the verse meters, with the mandal and sukta number",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "The Bible",
+      "category": "Books",
+      "base_url": "https://docs.api.bible",
+      "description": "Everything you need from the Bible in one discoverable place",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Thirukkural",
+      "category": "Books",
+      "base_url": "https://api-thirukkural.web.app/",
+      "description": "1330 Thirukkural poems and explanation in Tamil and English",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Vedic Society",
+      "category": "Books",
+      "base_url": "https://aninditabasu.github.io/indica/html/vs.html",
+      "description": "Descriptions of all nouns (names, places, animals, things) from vedic literature",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Wizard World",
+      "category": "Books",
+      "base_url": "https://wizard-world-api.herokuapp.com/swagger/index.html",
+      "description": "Get information from the Harry Potter universe",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Wolne Lektury",
+      "category": "Books",
+      "base_url": "https://wolnelektury.pl/api/",
+      "description": "API for obtaining information about e-books available on the WolneLektury.pl website",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Domainsdb.info",
+      "category": "Business",
+      "base_url": "https://domainsdb.info/",
+      "description": "Registered Domain Names Search",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "markerapi",
+      "category": "Business",
+      "base_url": "https://markerapi.com",
+      "description": "Trademark Search",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Redash",
+      "category": "Business",
+      "base_url": "https://redash.io/help/user-guide/integrations-and-api/api",
+      "description": "Access your queries and dashboards on Redash",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Smartsheet",
+      "category": "Business",
+      "base_url": "https://smartsheet.redoc.ly/",
+      "description": "Allows you to programmatically access and Smartsheet data and account information",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "SwiftKanban",
+      "category": "Business",
+      "base_url": "https://www.digite.com/knowledge-base/swiftkanban/article/api-for-swift-kanban-web-services/#restapi",
+      "description": "Kanban software, Visualize Work, Increase Organizations Lead Time, Throughput & Productivity",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Tenders in Hungary",
+      "category": "Business",
+      "base_url": "https://tenders.guru/hu/api",
+      "description": "Get data for procurements in Hungary in JSON format",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Tenders in Poland",
+      "category": "Business",
+      "base_url": "https://tenders.guru/pl/api",
+      "description": "Get data for procurements in Poland in JSON format",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Tenders in Romania",
+      "category": "Business",
+      "base_url": "https://tenders.guru/ro/api",
+      "description": "Get data for procurements in Romania in JSON format",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Tenders in Spain",
+      "category": "Business",
+      "base_url": "https://tenders.guru/es/api",
+      "description": "Get data for procurements in Spain in JSON format",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Tenders in Ukraine",
+      "category": "Business",
+      "base_url": "https://tenders.guru/ua/api",
+      "description": "Get data for procurements in Ukraine in JSON format",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Tomba email finder",
+      "category": "Business",
+      "base_url": "https://tomba.io/api",
+      "description": "Email Finder for B2B sales and email marketing and email verifier",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Public Holidays",
+      "category": "Calendar",
+      "base_url": "https://www.abstractapi.com/holidays-api",
+      "description": "Data on national, regional, and religious holidays via API",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Calendarific",
+      "category": "Calendar",
+      "base_url": "https://calendarific.com/",
+      "description": "Worldwide Holidays",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Checkiday - National Holiday API",
+      "category": "Calendar",
+      "base_url": "https://apilayer.com/marketplace/checkiday-api",
+      "description": "Industry-leading Holiday API. Over 5,000 holidays and thousands of descriptions. Trusted by the World's leading companies",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Church Calendar",
+      "category": "Calendar",
+      "base_url": "http://calapi.inadiutorium.cz/",
+      "description": "Catholic liturgical calendar",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Czech Namedays Calendar",
+      "category": "Calendar",
+      "base_url": "https://svatky.adresa.info",
+      "description": "Lookup for a name and returns nameday date",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Festivo Public Holidays",
+      "category": "Calendar",
+      "base_url": "https://docs.getfestivo.com/docs/products/public-holidays-api/intro",
+      "description": "Fastest and most advanced public holiday and observance service on the market",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Google Calendar",
+      "category": "Calendar",
+      "base_url": "https://developers.google.com/google-apps/calendar/",
+      "description": "Display, create and modify Google calendar events",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Hebrew Calendar",
+      "category": "Calendar",
+      "base_url": "https://www.hebcal.com/home/developer-apis",
+      "description": "Convert between Gregorian and Hebrew, fetch Shabbat and Holiday times, etc",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Holidays",
+      "category": "Calendar",
+      "base_url": "https://holidayapi.com/",
+      "description": "Historical data regarding holidays",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "LectServe",
+      "category": "Calendar",
+      "base_url": "http://www.lectserve.com",
+      "description": "Protestant liturgical calendar",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Nager.Date",
+      "category": "Calendar",
+      "base_url": "https://date.nager.at",
+      "description": "Public holidays for more than 90 countries",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Namedays Calendar",
+      "category": "Calendar",
+      "base_url": "https://nameday.abalin.net",
+      "description": "Provides namedays for multiple countries",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Non-Working Days",
+      "category": "Calendar",
+      "base_url": "https://github.com/gadael/icsdb",
+      "description": "Database of ICS files for non working days",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Non-Working Days",
+      "category": "Calendar",
+      "base_url": "https://isdayoff.ru",
+      "description": "Simple REST API for checking working, non-working or short days for Russia, CIS, USA and other",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Russian Calendar",
+      "category": "Calendar",
+      "base_url": "https://github.com/egno/work-calendar",
+      "description": "Check if a date is a Russian holiday or not",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "UK Bank Holidays",
+      "category": "Calendar",
+      "base_url": "https://www.gov.uk/bank-holidays.json",
+      "description": "Bank holidays in England and Wales, Scotland and Northern Ireland",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "BayFiles",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://bayfiles.com/docs/api",
+      "description": "Upload and share your files",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "ddownload",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://ddownload.com/api",
+      "description": "File Sharing and Storage",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Imgbb",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://api.imgbb.com/",
+      "description": "Simple and quick private image sharing",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Storj",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://docs.storj.io/dcs/",
+      "description": "Decentralized Open-Source Cloud Storage",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "The Null Pointer",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://0x0.st",
+      "description": "No-bullshit file hosting and URL shortening service",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "0x",
+      "category": "Cryptocurrency",
+      "base_url": "https://0x.org/api",
+      "description": "API for querying token and pool stats across various liquidity pools",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "1inch",
+      "category": "Cryptocurrency",
+      "base_url": "https://1inch.io/api/",
+      "description": "API for querying decentralize exchange",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "apilayer coinlayer",
+      "category": "Cryptocurrency",
+      "base_url": "https://coinlayer.com",
+      "description": "Real-time Crypto Currency Exchange Rates",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Binance",
+      "category": "Cryptocurrency",
+      "base_url": "https://github.com/binance/binance-spot-api-docs",
+      "description": "Exchange for Trading Cryptocurrencies based in China",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Bitcambio",
+      "category": "Cryptocurrency",
+      "base_url": "https://nova.bitcambio.com.br/api/v3/docs#a-public",
+      "description": "Get the list of all traded assets in the exchange",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "BitcoinAverage",
+      "category": "Cryptocurrency",
+      "base_url": "https://apiv2.bitcoinaverage.com/",
+      "description": "Digital Asset Price Data for the blockchain industry",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "BitcoinCharts",
+      "category": "Cryptocurrency",
+      "base_url": "https://bitcoincharts.com/about/exchanges/",
+      "description": "Financial and Technical Data related to the Bitcoin Network",
+      "authentication_type": "No"
+    }
+  ]
+}

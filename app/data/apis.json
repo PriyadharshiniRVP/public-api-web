@@ -1,0 +1,963 @@
+{
+  "apis": [
+    {
+      "api_name": "AdoptAPet",
+      "category": "Animals",
+      "base_url": "https://www.adoptapet.com/public/apis/pet_list.html",
+      "description": "Resource to help get pets adopted",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Cat Facts",
+      "category": "Animals",
+      "base_url": "https://alexwohlbruck.github.io/cat-facts/",
+      "description": "Daily cat facts",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Dog Facts",
+      "category": "Animals",
+      "base_url": "https://dukengn.github.io/Dog-facts-API/",
+      "description": "Random dog facts",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "HTTP Cat",
+      "category": "Animals",
+      "base_url": "https://http.cat/",
+      "description": "Cat for every HTTP Status",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "RandomDog",
+      "category": "Animals",
+      "base_url": "https://random.dog/woof.json",
+      "description": "Random pictures of dogs",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "RandomFox",
+      "category": "Animals",
+      "base_url": "https://randomfox.ca/floof/",
+      "description": "Random pictures of foxes",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Zoo Animals",
+      "category": "Animals",
+      "base_url": "https://zoo-animal-api.herokuapp.com/",
+      "description": "Facts and pictures of zoo animals",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "AniList",
+      "category": "Anime",
+      "base_url": "https://github.com/AniList/ApiV2-GraphQL-Docs",
+      "description": "Anime discovery & tracking",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "AnimeChan",
+      "category": "Anime",
+      "base_url": "https://github.com/RocktimSaikia/anime-chan",
+      "description": "Anime quotes (over 10k+)",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Jikan",
+      "category": "Anime",
+      "base_url": "https://jikan.moe",
+      "description": "Unofficial MyAnimeList API",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Studio Ghibli",
+      "category": "Anime",
+      "base_url": "https://ghibliapi.herokuapp.com",
+      "description": "Resources from Studio Ghibli films",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Trace Moe",
+      "category": "Anime",
+      "base_url": "https://soruly.github.io/trace.moe-api/#/",
+      "description": "A useful tool to get the exact scene of an anime from a screenshot",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Waifu.pics",
+      "category": "Anime",
+      "base_url": "https://waifu.pics/docs",
+      "description": "Image sharing platform for anime images",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Kitsu",
+      "category": "Anime",
+      "base_url": "https://kitsu.docs.apiary.io/",
+      "description": "Anime discovery platform",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Auth0",
+      "category": "Authentication and authorisation",
+      "base_url": "https://auth0.com",
+      "description": "Easy to implement, adaptable authentication and authorization platform",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "GetOTP",
+      "category": "Authentication and authorisation",
+      "base_url": "https://otp.dev/en/docs/",
+      "description": "Implement OTP flow quickly",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "MojoAuth",
+      "category": "Authentication and authorisation",
+      "base_url": "https://mojoauth.com",
+      "description": "Secure and modern passwordless authentication platform",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "SAWO Labs",
+      "category": "Authentication and authorisation",
+      "base_url": "https://sawolabs.com",
+      "description": "Simplify login and improve user experience by integrating passwordless authentication in your app",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Stytch",
+      "category": "Authentication and authorisation",
+      "base_url": "https://stytch.com/",
+      "description": "User infrastructure for modern applications",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Warrant",
+      "category": "Authentication and authorisation",
+      "base_url": "https://warrant.dev/",
+      "description": "APIs for authorization and access control",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Bitquery",
+      "category": "Blockchain",
+      "base_url": "https://graphql.bitquery.io/ide",
+      "description": "Onchain GraphQL APIs & DEX APIs",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Chainlink",
+      "category": "Blockchain",
+      "base_url": "https://chain.link/developer-resources",
+      "description": "Build hybrid smart contracts with Chainlink",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Etherscan",
+      "category": "Blockchain",
+      "base_url": "https://etherscan.io/apis",
+      "description": "Ethereum explorer API",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "The Graph",
+      "category": "Blockchain",
+      "base_url": "https://thegraph.com",
+      "description": "Indexing protocol for querying networks like Ethereum with GraphQL",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Alchemy Ethereum",
+      "category": "Blockchain",
+      "base_url": "https://docs.alchemy.com/alchemy/",
+      "description": "Ethereum Node-as-a-Service Provider",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Covalent",
+      "category": "Blockchain",
+      "base_url": "https://www.covalenthq.com/docs/api/",
+      "description": "Multi-blockchain data aggregator platform",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "INFURA Ethereum",
+      "category": "Blockchain",
+      "base_url": "https://infura.io/product/ethereum",
+      "description": "Interaction with the Ethereum mainnet and several testnets",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Apache Superset",
+      "category": "Business",
+      "base_url": "https://superset.apache.org/docs/api",
+      "description": "API to manage your BI dashboards and data sources on Superset",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Clearbit Logo",
+      "category": "Business",
+      "base_url": "https://clearbit.com/docs#logo-api",
+      "description": "Search for company logos and embed them in your projects",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Freelancer",
+      "category": "Business",
+      "base_url": "https://developers.freelancer.com",
+      "description": "Hire freelancers to get work done",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Google Analytics",
+      "category": "Business",
+      "base_url": "https://developers.google.com/analytics/",
+      "description": "Collect, configure and analyze your data to reach the right audience",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Mailchimp",
+      "category": "Business",
+      "base_url": "https://mailchimp.com/developer/",
+      "description": "Send marketing campaigns and transactional mails",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Square",
+      "category": "Business",
+      "base_url": "https://developer.squareup.com/reference/square",
+      "description": "Easy way to take payments, manage refunds, and help customers checkout online",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Trello",
+      "category": "Business",
+      "base_url": "https://developers.trello.com/",
+      "description": "Boards, lists and cards to help you organize and prioritize your projects",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "AnonFiles",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://anonfiles.com/docs/api",
+      "description": "Upload and share your files anonymously",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Box",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://developer.box.com/",
+      "description": "File Sharing and Storage",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Dropbox",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://www.dropbox.com/developers",
+      "description": "File Sharing and Storage",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Google Drive",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://developers.google.com/drive/",
+      "description": "File Sharing and Storage",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "OneDrive",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://developer.microsoft.com/onedrive",
+      "description": "File Sharing and Storage",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Pastebin",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://pastebin.com/doc_api",
+      "description": "Plain Text Storage",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Pinata",
+      "category": "Cloud storage and file sharing",
+      "base_url": "https://docs.pinata.cloud/",
+      "description": "IPFS Pinning Services API",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Azure DevOps Health",
+      "category": "Continuous integration",
+      "base_url": "https://docs.microsoft.com/en-us/rest/api/resourcehealth",
+      "description": "Resource health helps you diagnose and get support when an Azure issue impacts your resources",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Bitrise",
+      "category": "Continuous integration",
+      "base_url": "https://api-docs.bitrise.io/",
+      "description": "Build tool and processes integrations to create efficient development pipelines",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "CircleCI",
+      "category": "Continuous integration",
+      "base_url": "https://circleci.com/docs/api/v1-reference/",
+      "description": "Automate the software development process using continuous integration and continuous delivery",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Codeship",
+      "category": "Continuous integration",
+      "base_url": "https://docs.cloudbees.com/docs/cloudbees-codeship/latest/api-overview/",
+      "description": "Codeship is a Continuous Integration Platform in the cloud",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Travis CI",
+      "category": "Continuous integration",
+      "base_url": "https://docs.travis-ci.com/api/",
+      "description": "Sync your GitHub projects with Travis CI to test your code in minutes",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Buddy",
+      "category": "Continuous integration",
+      "base_url": "https://buddy.works/docs/api/getting-started/overview",
+      "description": "The fastest continuous integration and continuous delivery platform",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Lob.com",
+      "category": "Data validation",
+      "base_url": "https://lob.com/",
+      "description": "US Address Verification",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Postman Echo",
+      "category": "Data validation",
+      "base_url": "https://www.postman-echo.com",
+      "description": "Test api server to receive and return value from HTTP method",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "PurgoMalum",
+      "category": "Data validation",
+      "base_url": "http://www.purgomalum.com",
+      "description": "Content validator against profanity & obscenity",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "US Autocomplete",
+      "category": "Data validation",
+      "base_url": "https://www.smarty.com/docs/cloud/us-autocomplete-pro-api",
+      "description": "Enter address data quickly with real-time address suggestions",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "US Street Address",
+      "category": "Data validation",
+      "base_url": "https://www.smarty.com/docs/cloud/us-street-api",
+      "description": "Validate and append data for any US postal address",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "vatlayer",
+      "category": "Data validation",
+      "base_url": "https://vatlayer.com/documentation",
+      "description": "VAT number validation",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "US Extract",
+      "category": "Data validation",
+      "base_url": "https://www.smarty.com/products/apis/us-extract-api",
+      "description": "Extract postal addresses from any text including emails",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Agify.io",
+      "category": "Development",
+      "base_url": "https://agify.io",
+      "description": "Estimates the age from a first name",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "CountAPI",
+      "category": "Development",
+      "base_url": "https://countapi.xyz",
+      "description": "Free and simple counting service. You can use it to track page hits and specific events",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Genderize.io",
+      "category": "Development",
+      "base_url": "https://genderize.io",
+      "description": "Estimates a gender from a first name",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "GitHub",
+      "category": "Development",
+      "base_url": "https://docs.github.com/en/free-pro-team@latest/rest",
+      "description": "Make use of GitHub repositories, code and user info programmatically",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Httpbin",
+      "category": "Development",
+      "base_url": "https://httpbin.org/",
+      "description": "A Simple HTTP Request & Response Service",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "JSONbin.io",
+      "category": "Development",
+      "base_url": "https://jsonbin.io",
+      "description": "Free JSON storage service. Ideal for small scale Web apps, Websites and Mobile apps",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Nationalize.io",
+      "category": "Development",
+      "base_url": "https://nationalize.io",
+      "description": "Estimate the nationality of a first name",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "chucknorris.io",
+      "category": "Entertainment",
+      "base_url": "https://api.chucknorris.io",
+      "description": "JSON API for hand curated Chuck Norris jokes",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Corporate Buzz Words",
+      "category": "Entertainment",
+      "base_url": "https://github.com/sameerkumar18/corporate-bs-generator-api",
+      "description": "REST API for Corporate Buzz Words",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Excuser",
+      "category": "Entertainment",
+      "base_url": "https://excuser.herokuapp.com/",
+      "description": "Get random excuses for various situations",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Fun Fact",
+      "category": "Entertainment",
+      "base_url": "https://api.aakhilv.me",
+      "description": "A simple HTTPS api that can randomly select and return a fact from the FFA database",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Random Useless Facts",
+      "category": "Entertainment",
+      "base_url": "https://uselessfacts.jsph.pl/",
+      "description": "Get useless, but true facts",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Techy",
+      "category": "Entertainment",
+      "base_url": "https://techy-api.vercel.app/",
+      "description": "JSON and Plaintext API for tech-savvy sounding phrases",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Yo Momma Jokes",
+      "category": "Entertainment",
+      "base_url": "https://github.com/beanboi7/yomomma-apiv2",
+      "description": "REST API for Yo Momma Jokes",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Alpha Vantage",
+      "category": "Finance",
+      "base_url": "https://www.alphavantage.co/",
+      "description": "Realtime and historical stock data",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Binlist",
+      "category": "Finance",
+      "base_url": "https://binlist.net/",
+      "description": "Public access to a database of IIN/BIN information",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "CoinGecko",
+      "category": "Finance",
+      "base_url": "http://www.coingecko.com/api",
+      "description": "Cryptocurrency Price, Market, and Developer/Social Data",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "FRED",
+      "category": "Finance",
+      "base_url": "https://fred.stlouisfed.org/docs/api/fred/",
+      "description": "Economic data from the Federal Reserve Bank of St. Louis",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "IEX Cloud",
+      "category": "Finance",
+      "base_url": "https://iexcloud.io/docs/api/",
+      "description": "Realtime & Historical Stock and Market Data",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Yahoo Finance",
+      "category": "Finance",
+      "base_url": "https://www.yahoofinanceapi.com/",
+      "description": "Real time low latency Yahoo Finance API for stock market, crypto currencies, and currency exchange",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Tax Data API",
+      "category": "Finance",
+      "base_url": "https://apilayer.com/marketplace/tax_data-api",
+      "description": "Instant VAT number and tax validation across the globe",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Census.gov",
+      "category": "Government",
+      "base_url": "https://www.census.gov/data/developers/data-sets.html",
+      "description": "The US Census Bureau provides various APIs and data sets on demographics and businesses",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Data.gov",
+      "category": "Government",
+      "base_url": "https://api.data.gov/",
+      "description": "US Government Data",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "EPA",
+      "category": "Government",
+      "base_url": "https://www.epa.gov/developers/data-data-products#apis",
+      "description": "Web services and data sets from the US Environmental Protection Agency",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "FBI Wanted",
+      "category": "Government",
+      "base_url": "https://www.fbi.gov/wanted/api",
+      "description": "Access information on the FBI Wanted program",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Federal Register",
+      "category": "Government",
+      "base_url": "https://www.federalregister.gov/reader-aids/developer-resources/rest-api",
+      "description": "The Daily Journal of the United States Government",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "National Park Service, US",
+      "category": "Government",
+      "base_url": "https://www.nps.gov/subjects/developer/",
+      "description": "Data from the US National Park Service",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "USA.gov",
+      "category": "Government",
+      "base_url": "https://www.usa.gov/developer",
+      "description": "Authoritative information on U.S. programs, events, services and more",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Adzuna",
+      "category": "Jobs",
+      "base_url": "https://developer.adzuna.com/overview",
+      "description": "Job board aggregator",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Findwork",
+      "category": "Jobs",
+      "base_url": "https://findwork.dev/developers/",
+      "description": "Job board",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "GraphQL Jobs",
+      "category": "Jobs",
+      "base_url": "https://graphql.jobs/docs/api/",
+      "description": "Jobs with GraphQL",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Jooble",
+      "category": "Jobs",
+      "base_url": "https://jooble.org/api/about",
+      "description": "Job search engine",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Reed",
+      "category": "Jobs",
+      "base_url": "https://www.reed.co.uk/developers",
+      "description": "Job board aggregator",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "The Muse",
+      "category": "Jobs",
+      "base_url": "https://www.themuse.com/developers/api/v2",
+      "description": "Job board and company profiles",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "USAJOBS",
+      "category": "Jobs",
+      "base_url": "https://developer.usajobs.gov/",
+      "description": "US government job board",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Clarifai",
+      "category": "Machine learning",
+      "base_url": "https://docs.clarifai.com/api-guide/api-overview",
+      "description": "Computer Vision",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Cloudmersive",
+      "category": "Machine learning",
+      "base_url": "https://www.cloudmersive.com/image-recognition-and-processing-api",
+      "description": "Image captioning, face recognition, NSFW classification",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Dialogflow",
+      "category": "Machine learning",
+      "base_url": "https://cloud.google.com/dialogflow/docs/",
+      "description": "Natural Language Processing",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Keen IO",
+      "category": "Machine learning",
+      "base_url": "https://keen.io/",
+      "description": "Data Analytics",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "NLP Cloud",
+      "category": "Machine learning",
+      "base_url": "https://nlpcloud.io",
+      "description": "NLP API using spaCy and transformers for NER, sentiments, classification, summarization, and more",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Perspective",
+      "category": "Machine learning",
+      "base_url": "https://perspectiveapi.com",
+      "description": "NLP API to return probability that if text is toxic, obscene, insulting or threatening",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "WolframAlpha",
+      "category": "Machine learning",
+      "base_url": "https://products.wolframalpha.com/api/",
+      "description": "Provides specific answers to questions using data and algorithms",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Creative Commons Catalog",
+      "category": "Opensource projects",
+      "base_url": "https://api.creativecommons.engineering/",
+      "description": "Search among openly licensed and public domain works",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Datamuse",
+      "category": "Opensource projects",
+      "base_url": "https://www.datamuse.com/api/",
+      "description": "Word-finding query engine",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Evil Insult Generator",
+      "category": "Opensource projects",
+      "base_url": "https://evilinsult.com/api",
+      "description": "Evil Insults",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "GitHub Contribution Chart Generator",
+      "category": "Opensource projects",
+      "base_url": "https://github-contributions.vercel.app",
+      "description": "Create an image of your GitHub contributions",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "GitHub ReadMe Stats",
+      "category": "Opensource projects",
+      "base_url": "https://github.com/anuraghazra/github-readme-stats",
+      "description": "Add dynamically generated statistics to your GitHub profile ReadMe",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Metabase",
+      "category": "Opensource projects",
+      "base_url": "https://www.metabase.com/",
+      "description": "An open source Business Intelligence server to share data and analytics inside your company",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Shields",
+      "category": "Opensource projects",
+      "base_url": "https://shields.io/",
+      "description": "Concise, consistent, and legible badges in SVG and raster format",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Codeforces",
+      "category": "Programming",
+      "base_url": "https://codeforces.com/apiHelp",
+      "description": "Get access to Codeforces data",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Hackerearth",
+      "category": "Programming",
+      "base_url": "https://www.hackerearth.com/docs/wiki/developers/v4/",
+      "description": "For compiling and running code in several languages",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Judge0 CE",
+      "category": "Programming",
+      "base_url": "https://ce.judge0.com/",
+      "description": "Online code execution system",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "KONTESTS",
+      "category": "Programming",
+      "base_url": "https://kontests.net/api",
+      "description": "For upcoming and ongoing competitive coding contests",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Mintlify",
+      "category": "Programming",
+      "base_url": "https://docs.mintlify.com",
+      "description": "For programmatically generating documentation for code",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Wandbox",
+      "category": "Programming",
+      "base_url": "https://github.com/melpon/wandbox/blob/master/kennel2/API.rst",
+      "description": "Code compiler supporting 35+ languages mentioned at wandbox.org",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "AbuseIPDB",
+      "category": "Security",
+      "base_url": "https://docs.abuseipdb.com/",
+      "description": "IP/domain/URL reputation",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Google Safe Browsing",
+      "category": "Security",
+      "base_url": "https://developers.google.com/safe-browsing/",
+      "description": "Google Link/Domain Flagging",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "HaveIBeenPwned",
+      "category": "Security",
+      "base_url": "https://haveibeenpwned.com/API/v3",
+      "description": "Passwords which have previously been exposed in data breaches",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Shodan",
+      "category": "Security",
+      "base_url": "https://developer.shodan.io/",
+      "description": "Search engine for Internet connected devices",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "VirusTotal",
+      "category": "Security",
+      "base_url": "https://www.virustotal.com/en/documentation/public-api/",
+      "description": "VirusTotal File/URL Analysis",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "BinaryEdge",
+      "category": "Security",
+      "base_url": "https://docs.binaryedge.io/api-v2.html",
+      "description": "Provide access to BinaryEdge 40fy scanning platform",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "National Vulnerability Database",
+      "category": "Security",
+      "base_url": "https://nvd.nist.gov/vuln/Data-Feeds/JSON-feed-changelog",
+      "description": "U.S. National Vulnerability Database",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "apilayer languagelayer",
+      "category": "Text analysis",
+      "base_url": "https://languagelayer.com/",
+      "description": "Language Detection JSON API supporting 173 languages",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Aylien Text Analysis",
+      "category": "Text analysis",
+      "base_url": "https://docs.aylien.com/textapi/#getting-started",
+      "description": "A collection of information retrieval and natural language APIs",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Cloudmersive Natural Language Processing",
+      "category": "Text analysis",
+      "base_url": "https://www.cloudmersive.com/nlp-api",
+      "description": "Natural language processing and text analysis",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Detect Language",
+      "category": "Text analysis",
+      "base_url": "https://detectlanguage.com/",
+      "description": "Detects text language",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Google Cloud Natural",
+      "category": "Text analysis",
+      "base_url": "https://cloud.google.com/natural-language/docs/",
+      "description": "Natural language understanding technology, including sentiment, entity and syntax analysis",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Sentiment Analysis",
+      "category": "Text analysis",
+      "base_url": "https://www.meaningcloud.com/developer/sentiment-analysis",
+      "description": "Multilingual sentiment analysis of texts from different sources",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Watson Natural Language Understanding",
+      "category": "Text analysis",
+      "base_url": "https://cloud.ibm.com/apidocs/natural-language-understanding/natural-language-understanding",
+      "description": "Natural language processing for advanced text analysis",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Breaking Bad",
+      "category": "Video",
+      "base_url": "https://breakingbadapi.com/documentation",
+      "description": "Breaking Bad API",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Dailymotion",
+      "category": "Video",
+      "base_url": "https://developer.dailymotion.com/",
+      "description": "Dailymotion Developer API",
+      "authentication_type": "OAuth"
+    },
+    {
+      "api_name": "Harry Potter Characters",
+      "category": "Video",
+      "base_url": "https://hp-api.herokuapp.com/",
+      "description": "Harry Potter Characters Data with with imagery",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "Open Movie Database",
+      "category": "Video",
+      "base_url": "http://www.omdbapi.com/",
+      "description": "Movie information",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Ron Swanson Quotes",
+      "category": "Video",
+      "base_url": "https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api",
+      "description": "Television",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "SWAPI",
+      "category": "Video",
+      "base_url": "https://swapi.dev/",
+      "description": "All the Star Wars data you've ever wanted",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "TMDb",
+      "category": "Video",
+      "base_url": "https://www.themoviedb.org/documentation/api",
+      "description": "Community-based movie data",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "7Timer!",
+      "category": "Weather",
+      "base_url": "http://www.7timer.info/doc.php?lang=en",
+      "description": "Weather, especially for Astroweather",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "AccuWeather",
+      "category": "Weather",
+      "base_url": "https://developer.accuweather.com/apis",
+      "description": "Weather and forecast data",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "apilayer weatherstack",
+      "category": "Weather",
+      "base_url": "https://weatherstack.com/",
+      "description": "Real-Time & Historical World Weather Data API",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "MetaWeather",
+      "category": "Weather",
+      "base_url": "https://www.metaweather.com/api/",
+      "description": "Weather",
+      "authentication_type": "No"
+    },
+    {
+      "api_name": "OpenWeatherMap",
+      "category": "Weather",
+      "base_url": "https://openweathermap.org/api",
+      "description": "Weather",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "WeatherAPI",
+      "category": "Weather",
+      "base_url": "https://www.weatherapi.com/",
+      "description": "Weather API with other stuff like Astronomy and Geolocation API",
+      "authentication_type": "apiKey"
+    },
+    {
+      "api_name": "Weatherbit",
+      "category": "Weather",
+      "base_url": "https://www.weatherbit.io/api",
+      "description": "Weather",
+      "authentication_type": "apiKey"
+    }
+  ]
+}

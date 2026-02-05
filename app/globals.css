@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Base color scheme */
+:root {
+  --background: #ffffff;
+  --foreground: #09090b;
+  color-scheme: light;
+}
+
+/*
+  Dark mode
+  IMPORTANT:
+  We KEEP color-scheme: light
+  so native elements (select, option, scrollbar)
+  don’t break in dark mode.
+*/
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  color-scheme: light;
+}
+
+/* Base body styles */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Better text rendering */
+h1,
+h2,
+h3 {
+  letter-spacing: -0.01em;
+}
+
+/* Consistent section spacing */
+section {
+  scroll-margin-top: 80px;
+}
