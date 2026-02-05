@@ -97,9 +97,9 @@ npm run lint     # Run ESLint
 
 3.Color Palette:
 
-  Light: White background with zinc/gray accents
+  -Light: White background with zinc/gray accents
 
-  Dark: Dark gray background with light text
+  -Dark: Dark gray background with light text
 
 Typography: System fonts for readability
 
@@ -130,15 +130,15 @@ Create a clean JSON structure with proper formatting. Also generate TypeScript i
 ### Deployment
 Deployed on Vercel
 
-The project is deployed on Vercel with:
+-The project is deployed on Vercel with:
 
-Automatic Deployments - On every push to main branch
+-Automatic Deployments - On every push to main branch
 
-Edge Network - Global CDN for fast loading
+-Edge Network - Global CDN for fast loading
 
-SSL Certificate - Secure HTTPS connections
+-SSL Certificate - Secure HTTPS connections
 
-Custom Domain - Configured through Vercel dashboard
+-Custom Domain - Configured through Vercel dashboard
 
 ### Learning Outcomes
 
@@ -169,25 +169,25 @@ This project was a comprehensive learning experience that significantly advanced
 ### Contributing
 Contributions are welcome! Please follow these steps:
 
-Fork the repository
+-Fork the repository
 
-Create a feature branch (git checkout -b feature/AmazingFeature)
+-Create a feature branch (git checkout -b feature/AmazingFeature)
 
-Commit changes (git commit -m 'Add AmazingFeature')
+-Commit changes (git commit -m 'Add AmazingFeature')
 
-Push to branch (git push origin feature/AmazingFeature)
+-Push to branch (git push origin feature/AmazingFeature)
 
-Open a Pull Request
+-Open a Pull Request
 
 
 ### Acknowledgments
-public-apis community for the dataset
+-public-apis community for the dataset
 
-Next.js Team for the amazing framework
+-Next.js Team for the amazing framework
 
-Vercel for deployment platform
+-Vercel for deployment platform
 
-RaftLabs for the internship opportunity and assessment
+-RaftLabs for the internship opportunity and assessment
 
 ### Contact
 **[Priyadharshini ](mailto:priyarama2209@gmail.com)**
