@@ -4,10 +4,8 @@ A curated directory of free public APIs for developers and creators.
 Built with Next.js 14, Tailwind CSS, and TypeScript.
 
 ## Live Demo
-**[View Live Site](https://public-api-web.vercel.app)** 
+**[Public-api-hub](https://public-api-web.vercel.app)** 
 
-## Repository
-**[GitHub Repository](https://github.com/PriyadharshiniRVP/public-api-web)**
 
 ## Project Overview
 This project is a modern, responsive directory of public APIs where developers can discover, search, and explore free APIs across various categories. Built as part of the RaftLabs internship assessment, it demonstrates proficiency with Next.js 14, TypeScript, Tailwind CSS, and modern web development practices.
@@ -29,7 +27,7 @@ This project is a modern, responsive directory of public APIs where developers c
 - **Clean Navigation** - Intuitive user experience with clear hierarchy
 - **Polish & Interactions** - Smooth transitions and hover effects
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Frontend
 - **Next.js 14** - App Router for routing and rendering
