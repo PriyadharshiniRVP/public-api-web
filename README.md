@@ -33,7 +33,6 @@ This project is a modern, responsive directory of public APIs where developers c
 - **Next.js 14** - App Router for routing and rendering
 - **TypeScript** - Type-safe development
 - **Tailwind CSS** - Utility-first CSS framework
-- **React Hooks** - useState, useEffect, useMemo for state management
 
 ### Development Tools
 - **ESLint & Prettier** - Code quality and formatting
